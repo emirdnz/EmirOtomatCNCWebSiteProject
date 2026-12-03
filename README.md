@@ -1,5 +1,7 @@
 # Emir Otomat CNC — Kurumsal Web Sitesi
 
+**Canlı site / Live site:** [emirotomatcnc.com](https://emirotomatcnc.com)
+
 > **EN —** The current public website of a CNC automatic-lathe parts manufacturer: bilingual (TR/EN)
 > React + Vite single-page app on Netlify, plus a small Node.js/Express service that e-mails quote
 > requests with attached technical drawings.
